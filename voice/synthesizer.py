@@ -2,9 +2,11 @@ import json
 import os
 from pathlib import Path
 
+from dotenv import load_dotenv
 from elevenlabs import VoiceSettings
 from elevenlabs.client import ElevenLabs
 
+load_dotenv()
 _client = ElevenLabs(api_key=os.getenv("ELEVEN_API_KEY"))
 
 
