@@ -1,0 +1,5 @@
+elevenlabs==1.54.0
+openai==1.59.0
+python-dotenv==1.0.1
+pyyaml==6.0.2
+watchdog==6.0.0

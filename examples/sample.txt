@@ -1,0 +1,8 @@
+Welcome to the quarterly product update.
+
+This release introduces three major improvements: faster search indexing,
+a redesigned dashboard, and support for bulk exports in CSV and JSON formats.
+
+We also fixed 14 bugs reported by the community. Full changelog at our docs site.
+
+Thank you for your continued feedback.

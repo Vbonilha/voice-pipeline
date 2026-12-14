@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+inbox/
+output/
+*.mp3
+.DS_Store

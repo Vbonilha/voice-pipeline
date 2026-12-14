@@ -1,0 +1,18 @@
+paths:
+  inbox: inbox     # drop .txt files here
+  output: output   # MP3 + JSON land here
+
+voice:
+  voice_id: "EXAVITQu4vr4xnSDxMaL"   # ElevenLabs voice ID (Bella default)
+  model: eleven_multilingual_v2
+  stability: 0.70
+  similarity_boost: 0.75
+  style: 0.20
+  speaker_boost: true
+
+preprocessing:
+  enabled: false                       # set to true to rewrite text via LLM first
+  model: gpt-4o-mini
+  instruction: >
+    Rewrite the following text to sound natural when spoken aloud.
+    Remove markdown formatting, expand abbreviations, and keep it concise.
