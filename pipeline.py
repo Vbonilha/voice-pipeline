@@ -26,7 +26,7 @@ def load_config(path: str = "config.yaml") -> dict:
 class TextFileHandler(FileSystemEventHandler):
     def __init__(self, config: dict):
         self.config = config
-        self.output = Path(config["paths"]["output"])
+        self.output = (_HERE / config["paths"]["output"]).resolve()
         self.output.mkdir(parents=True, exist_ok=True)
         self._seen: set[str] = set()
 
@@ -77,7 +77,7 @@ class TextFileHandler(FileSystemEventHandler):
 
 def main():
     config = load_config()
-    inbox = Path(config["paths"]["inbox"])
+    inbox = (_HERE / config["paths"]["inbox"]).resolve()
     inbox.mkdir(parents=True, exist_ok=True)
 
     handler = TextFileHandler(config)
